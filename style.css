@@ -1,0 +1,53 @@
+body {
+  background-color: #f0f4f8;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+/* The white card in the center */
+.container {
+  background: white;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+/* The heading */
+h1 {
+  color: #2d3748;
+  font-size: 2rem;
+}
+
+/* The paragraph */
+p {
+  color: #718096;
+}
+
+/* The button */
+button {
+  background-color: #4a90e2;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* Button hover effect */
+button:hover {
+  background-color: #357abd;
+}
+
+/* The message text */
+#message {
+  margin-top: 16px;
+  font-size: 1.1rem;
+  color: #38a169;
+  font-weight: bold;
+}
